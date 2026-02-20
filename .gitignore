@@ -1,0 +1,5 @@
+# Zed caches built grammars and cloned repositories here
+/grammars/
+
+# OS generated files
+.DS_Store
