@@ -1,0 +1,10 @@
+id = "morpho"
+name = "Morpho"
+version = "0.0.1"
+schema_version = 1
+authors = ["Emmanuel Flores <eq.emmanuel.137@gmail.com>"]
+description = "Morpho syntax highlighting for Zed"
+
+[grammars.morpho]
+repository = "file:///Users/emmanuelflores/GitHub/tree-sitter-morpho"
+rev = "804e62e08c8570f7c7c7b5cf426b9da45adc9b44"
