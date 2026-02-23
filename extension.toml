@@ -7,4 +7,4 @@ description = "Morpho syntax highlighting for Zed"
 
 [grammars.morpho]
 repository = "file:///Users/emmanuelflores/GitHub/tree-sitter-morpho"
-rev = "804e62e08c8570f7c7c7b5cf426b9da45adc9b44"
+rev = "992e86d0079fc62a8191ba05805dc747b0df2d09"
